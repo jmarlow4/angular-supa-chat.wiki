@@ -1,5 +1,8 @@
 ### Prerequisites
-Have Node installed (latest LTS: 20.12.2), and install the `@angular/cli` package globally. I install and manage different Node versions with NVM and use [PNPM](https://pnpm.io/installation) instead of NPM.
+Have Node installed (latest LTS: 20.12.2), and install the `@angular/cli` package globally like so... 
+`pnpm install -g @angular/cli@latest`
+
+I install and manage different Node versions with NVM and use [PNPM](https://pnpm.io/installation) instead of NPM.
 
 ### Step 1: `ng new`
 In the terminal run: `ng new angular-supa-chat`
